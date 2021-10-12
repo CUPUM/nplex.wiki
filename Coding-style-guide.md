@@ -1,6 +1,6 @@
 ## Casing
 
-Where no language-specific convention is well established, always favor **snake case**. This applies to directory names, file names, css selector names.
+Where no language-specific convention is well established, always favor **kebab case**. This applies to directory names, file names, css selector names.
 
 Reserve **snake case** for environment variables or other important, large scope variables spelled in capital letters.
 
