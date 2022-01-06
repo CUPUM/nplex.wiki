@@ -103,7 +103,9 @@ Voici, sous forme de liste, l'essentiel des énoncés partagés par les particip
 
 ### Scénarios
 
-Pour le travail de certains, il y a un intérêt dans l’éventuel accès à un cadre de référence qui dépasse uniquement les projets exemplaires avec, par exemple, des guides sur les meilleures pratiques. La pertinence de documenter post-mortem des projets ayant moins bien fonctionnés, leurs étapes ou processus problématiques, a aussi été soulignée comme outil potentiel.
+Pour le travail de certains, il y a un intérêt dans l’éventuel accès à un cadre de référence maintenu à jour périodiquement. Tous les participants d'un projet n'ont pas la même voix, un cadre pourrait contribuer à «&nbsp;égaliser&nbsp;» la place de tous. Ce cadre de référence pourrait prendre la forme d'une base de données accessible qui documente des précédents, des meilleures pratiques, des projets qui se sont distingués. Il a aussi été soulignée qu'il serait pertinent d'inclure dans ces références des post-mortem des projets ayant moins bien fonctionnés, leurs étapes ou processus problématiques.
+
+Un participant note aussi qu'il est particulier que les nouveaux projets de construction à Montréal ne propose jamais de bâtiments de type «&nbsp;plex&nbsp;». Peut-être que la plateforme pourrait mettre en valeur cette forme urbaine, ou proposer du contenu qui se questionne sur leur absence dans les nouveaux projets?
 
 Les projets d’urbanisme et d’architecture sont généralement soumis à un processus de gestion, il serait intéressant d’inclure le déroulement des étapes/phases de ce processus aux fiches des projets pour y présenter, d’une manière ou d’une autre, ce qui a bien fonctionné ou non. L’application web pourrait proposer un tableau-calendrier sur les pages des fiches de projet dans l’optique de synthétiser visuellement ces processus. Pouvons-nous définir des aspects communs aux divers types de projets? Comment structurer un tel tableau?
 
@@ -122,6 +124,8 @@ Plusieurs participants observent une pauvre transmission des connaissances à l'
 De manière générale, les membres du comité notent un manque d’échange de données et de connaissances entre les arrondissements. Tous gagneraient à se parler davantage, et dans le cadre des problématiques abordées par _nplex_, peut-être que le Bureau du Design pourrait être l'agent qui anime cette communication, la colle entre les différentes parties.
 
 Le temps nécessaire pour faire les projets est généralement lié à sa qualité; un bon projet prend du temps.
+
+Il y a plusieurs échelles de travail, les projets de petite échelle s'inscrivent dans ces contexte de développement
 
 ## Notes 
 
