@@ -107,13 +107,17 @@ Pour le travail de certains, il y a un intérêt dans l’éventuel accès à un
 
 Un participant note aussi qu'il est particulier que les nouveaux projets de construction à Montréal ne propose jamais de bâtiments de type «&nbsp;plex&nbsp;». Peut-être que la plateforme pourrait mettre en valeur cette forme urbaine, ou proposer du contenu qui se questionne sur leur absence dans les nouveaux projets?
 
-Les projets d’urbanisme et d’architecture sont généralement soumis à un processus de gestion, il serait intéressant d’inclure le déroulement des étapes/phases de ce processus aux fiches des projets pour y présenter, d’une manière ou d’une autre, ce qui a bien fonctionné ou non. L’application web pourrait proposer un tableau-calendrier sur les pages des fiches de projet dans l’optique de synthétiser visuellement ces processus. Pouvons-nous définir des aspects communs aux divers types de projets? Comment structurer un tel tableau?
+La direction de l’urbanisme met en place un processus de gestion pour chaque projet. Ce processus s’étend de la planification jusqu’à la mise en œuvre et comprend des jalons spécifiques tels que des présentations, des consultations citoyennes. Malgré qu’il s’agisse là d’une échelle de gestion beaucoup plus large que les projets visés par nplex, les préoccupations de cette gestion marquent tout de même de manière important le contexte des petits projets de développement.
+
+Il serait intéressant d’inclure le déroulement des étapes/phases de processus similaires, à une plus petite échelle, dans les fiches des projets pour y présenter une synthèse chronologique de ce qui a bien fonctionné ou non. L’application web pourrait proposer un tableau-calendrier sur les pages des fiches de projet dans l’optique de synthétiser visuellement ces processus. Pouvons-nous définir des aspects communs aux divers types de projets? Comment structurer un tel tableau?
 
 La ville détient et utilise déjà des barèmes d’évaluation pour les différents types de soumissions. Pourrait-elle nous en fournir des extraits?
 
-Les membres du comité notent que les projets rencontrés sont souvent mal contextualisés, tant au niveau de la conception (leur design) que de la documentation (les archives disponibles). Les architectes externes associés aux demandes déposées répondent rarement aux attentes en ce qui touche la prise en compte du contexte du site dans les propositions, l’intégration architecturale et historique. Une étude historique du site est souvent requise, mais celle-ci est malheureusement typiquement traitée de manière accessoire. Certains arrondissements regroupent présentement des banques de photos et de données pour documenter cette dimension des projets, mais ce n’est pas une pratique adoptée systématiquement.
+Les membres du comité notent que les projets rencontrés sont souvent mal contextualisés, tant au niveau de la conception (leur design) que de la documentation (les archives disponibles). Les architectes externes associés aux demandes déposées répondent rarement aux attentes en ce qui touche la prise en compte du contexte du site dans les propositions, l’intégration architecturale et historique. Une étude historique du site est souvent requise, mais celle-ci est malheureusement typiquement traitée de manière accessoire, les analyses rendues sont plus souvent qu'autrement pauvres. En rétroaction, des employés de la division de l'urbanisme de certains arrondissement font leur propre recherche de photos anciennes, sur la morphologie du site, etc. À l'inverse des études déposées par les promotteurs qui sont privées et ne peuvent être diffusées sans leur accord, les archives et références colligées par les employés des arrondissements sont des informations déjà disponibles. Malheureusement, personne ne la demande! _Nplex_ devrait rattacher ces documents d'intérêt aux fiches de projets pour en faciliter l'accès à titre de référence dans le futur.
 
-Il serait surprenant d’arriver à obtenir les droits pour diffuser les études de site urbain commandées par les demandeurs et/ou les architectes, mais pourrions-nous avoir accès aux références et archives historiques colligées par celles-ci afin de les rendre publiques? Pour bien répondre aux lacunes soulevées, la plateforme _nplex_ devra inclure autant que possible des photos historiques des lieux et des données ou images détaillant la morphologie des sites. 
+Certains arrondissements regroupent présentement des banques de photos et de données pour documenter cette dimension des projets, mais ce n’est pas une pratique adoptée systématiquement.
+
+Il serait surprenant d’arriver à obtenir les droits pour diffuser les études de site urbain commandées par les demandeurs et/ou les architectes, mais pourrions-nous avoir accès aux références et archives historiques colligées par celles-ci afin de les rendre publiques? Pour bien répondre aux lacunes soulevées, la plateforme _nplex_ devra inclure autant que possible des photos historiques des lieux et des données ou images détaillant la morphologie des sites.
 
 À noter que ce ne sont pas uniquement les architectes qui font ces études, elles sont aussi souvent mandatées à des consultants externes et des historiens car ce ne sont pas tous les architectes qui ont les compétences ou le réflexe de les produire.
 
@@ -121,12 +125,12 @@ Dans le même ordre d’idée, il serait aussi pertinent de profiter de _nplex_ 
 
 Plusieurs participants observent une pauvre transmission des connaissances à l'interne. La communication est beaucoup axée sur l'oral avec parfois peu de documentation, un fonctionnement qui n’est pas nécessairement compatible avec un mouvement fréquent de personnel.
 
-De manière générale, les membres du comité notent un manque d’échange de données et de connaissances entre les arrondissements. Tous gagneraient à se parler davantage, et dans le cadre des problématiques abordées par _nplex_, peut-être que le Bureau du Design pourrait être l'agent qui anime cette communication, la colle entre les différentes parties.
+De manière générale, les membres du comité notent un manque d’échange de données et de connaissances entre les arrondissements. Tous gagneraient à se parler davantage, et dans le cadre des problématiques abordées par _nplex_, peut-être que le Bureau du Design pourrait être l'agent qui anime cette communication, la colle entre les différentes parties. Certains remarquent aussi une division entre les arrondissements et la ville centre où des connaissances et outils sollicités par les uns ne sont pas toujours accessibles aux autres.
 
 Le temps nécessaire pour faire les projets est généralement lié à sa qualité; un bon projet prend du temps.
 
-Il y a plusieurs échelles de travail, les projets de petite échelle s'inscrivent dans ces contexte de développement
+Pour éviter que les documents de références (guides, fiches, etc.) ne se retrouvent tablettés rapidement, il faudrait permettre aux éditeurs (et potentiellement au public?) de les commenter, les réviser, etc.
 
 ## Notes 
 
-> Quoi retenir du déroulement de la séance (auto-critique, etc.) ?
+> Note supplémentaires post-atelier. Quoi retenir du déroulement de la séance (auto-critique, etc.), points saillants ?
