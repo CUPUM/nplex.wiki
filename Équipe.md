@@ -1,3 +1,3 @@
-## Équipe de développement
+## Conception et développement
 
 ## Comité de conseil
