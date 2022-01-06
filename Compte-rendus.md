@@ -1,0 +1,128 @@
+# Atelier 0: démarrage du projet 
+
+## Personnes présentes
+
+| Nom | Affiliation | Rôle |
+|--- | --- | --- |
+| Shin Koseki | CUPUM | Animateur |
+| Emmanuel Beaudry Marchand | CUPUM | Animateur |
+| Nima Behforouz | CEN-R | Observateur |
+| Jean-François Lusignan | VdeM | Participant |
+| Jeanne Leblanc-Trudeau | VdeM | Participante |
+| Elise Lacoursière Bourget | Arrondissement d’Outremont | Participante |
+| Sébastien Aumais | Arrondissement de Ville-Marie | Participant |
+| Julien Rozon | Arrondissement de Ville-Marie | Participant |
+
+## Compte rendu 
+
+Certains arrondissements tiennent un processus annuel d’identification de projets exemplaires en termes de préservation du patrimoine, il serait intéressant pour l’équipe de conception et de développement de prendre connaissance de ce processus pour voir s’il est possible d’en tirer des éléments pertinents pour nplex. 
+
+L'arrondissement d’Outremont accuse d’un maillon manquant dans la publication interne de fiches de projets, pourrait-il y avoir une démarche collaborative entre l’arrondissement, la ville, et les citoyens? Devrions-nous réfléchir à inclure des fiches de valorisation patrimoniale? Ou plutôt valoriser l’aspect patrimonial au niveau de fiches génériques? 
+
+Il serait aussi pertinent de s’assurer de documenter des projets de plus petite envergure, qui n’impliquent pas forcément une demande de permis, qui sont simples mais bien exécutés. Les projets de ce type constituent une partie importante des travaux révisés par les arrondissements. Par exemple, la plateforme pourrait prendre en compte des projets de changement de fenêtres, de revêtement de façade, etc. 
+
+Pareillement, une lacune des démarches et outils actuels employés par la Ville et ses arrondissements et relevé par plusieurs membres du comité est un manque de valorisation des projets de restauration. Pour certains, les changements de maçonnerie, de porte, de fenêtres représentent facilement 50% à 60% des projets rencontrés au travail. 
+
+En ce qui concerne l’exposition de certains acteurs/entrepreneurs impliqués dans les projets, serait-ce accepté par la ville? L’identification de professionnels et d’artisans du design ayant participé aux travaux soulèverait quels questionnements éthiques? 
+
+La ville et certaines initiatives indépendantes mobilisent déjà quelques plateformes web pour l’exploration cartographique de divers jeux de donnés. Il faudrait entrer en contact avec les personnes responsables afin de déterminer s’il serait possible pour nplex de profiter de ces données en accédant à des APIs déjà en place. 
+
+# Atelier 1: l’exemplarité et idéation d’usages 
+
+## Personnes présentes 
+
+| Nom | Affiliation | Rôle |
+|--- | --- | --- |
+| Emmanuel Beaudry Marchand | CUPUM | Animateur |
+| Soizic Ernoult | CEN-R | Observatrice |
+| Nima Behforouz | CEN-R | Observateur |
+| Shin Koseki | CUPUM | Participant |
+| Jeanne Leblanc-Trudeau | VdeM | Participante |
+| Elise Lacoursière Bourget | Arrondissement d’Outremont | Participante |
+| Sébastien Aumais | Arrondissement de Ville-Marie | Participant |
+| Julien Rozon | Arrondissement de Ville-Marie | Participant |
+
+## Activités 
+
+L'atelier était organisé autour d’une suite d’exercices dirigés et d’une discussion qui avaient pour objectif d'aider à souligner des manquements particuliers à combler dans les contextes professionnels actuels des membres du comité de conseil ou des éléments supplémentaires à intégrer lors de la conception de l’application web. 
+
+Dans un premier temps, les participants ont été invité à identifier, en quelques courts énoncés, les aspects structurants de leur définition de l’exemplarité en lien avec les projets typiquement croisés dans leur pratique quotidienne. Dans un deuxième temps, deux situations en lien avec la vocation visée de la plateforme nplex ont été soumises aux participants:
+
+> 1. Quelle démarche employez-vous pour chercher et trouver des références de projets lorsque nécessaire dans votre travail? (Ex.: ...pour chercher des comparables lors de l’évaluation d’une demande de permis)
+>
+> 2. Comment procédez-vous pour communiquer, valoriser, ou souligner un projet auprès de vos paires? 
+
+Pour chacune de ces situations hypothétiques, il était demandé aux participant d’imaginer individuellement deux scénarios de résolution puis d’en noter les grandes lignes sur des post-it :
+
+> - Pensez à un premier scénario en respect des outils et démarches qui vous sont actuellement disponibles;
+>
+> - Imaginez un second scénario, cette-fois en synthétisant une approche alternative que vous jugez idéale. 
+
+Enfin, l’activité s’est conclue avec une discussion ouverte autour des scénarios recueillis pour les mettre en perspective et approfondir collaborativement les raisonnements sous-jacents.
+
+## Compte rendu 
+
+### Aspects d'exemplarité
+
+Les résultats de ce premier exercice visant à contribuer au cadrage de l’exemplarité sont disponible sous la forme d'un tableau blanc virtuel ici: https://www.figma.com/file/obTuJ89sYcqhxGvzg9bcpc/atelier-1-ideation?node-id=0%3A1
+
+Voici, sous forme de liste, l'essentiel des énoncés partagés par les participants:
+
+- Esthétisme: qualité des matériaux et des détails architecturaux, sobriété
+- Innovation et audace: concept et stratégie de design
+- Patrimoine paysage: respect du cadre naturel / végétal
+- Durabilité: qualité de l'intervention, limiter les impacts négatifs sur l'environnement
+- Démarche: sensibilité au contexte, compréhension du cadre bâti
+- Compatibilité
+- Diversité + + + et inclusion
+- Intégration dans le contexte et intégration (utilisation) du contexte (physique, social, naturel) à la conception
+- Conservation: détails architecturaux préservés et entretien
+- Acceptabilité sociale: usage / volumétrie / implantation / impact positif sur le voisinage
+- Exemplarité pour qui? Professionnels, practiciens
+- Transparence: documentation / diffusion des étapes
+- Plus value environnementale, sociale, économique
+- Pourcentage de conservation du patrimoine naturel et bâti
+- Analyse pré-projet du besoin
+- Processus de concertation inclusif: experts, citoyens, professionnels
+- Mise en valeur de l'expertise locale
+- Processus d'octroi de contrat ouvert et accessible: accès des contrats à la relève
+- Qualité des matériaux
+- Amélioration du cadre de vie
+- Minimise les impacts négatifs sur le voisinage
+- Comporte une architecture contemporaine
+- Valorise la mixité des typologies visant la densité urbaine
+- Fait l'objet d'une rencontre de voisinage ou d'une séance d'information
+- Utilise le moins de matière possible pour le meilleur effet / résultat
+- Langage architectural novateur et spécifique au concepteur
+- Reste capable d'évoluer avec le changement des usages
+- Maximise les usages
+- Utilise les meilleures pratiques en matière de construction et d'aménagement
+- Équilibre d'intégration et de contraste avec l'existant
+- Met en valeur un savoir-faire local
+- L'exemplarité dans la pratique et la démarche, pas seulement dans le résultat
+
+### Scénarios
+
+Pour le travail de certains, il y a un intérêt dans l’éventuel accès à un cadre de référence qui dépasse uniquement les projets exemplaires avec, par exemple, des guides sur les meilleures pratiques. La pertinence de documenter post-mortem des projets ayant moins bien fonctionnés, leurs étapes ou processus problématiques, a aussi été soulignée comme outil potentiel. 
+
+Les projets d’urbanisme et d’architecture sont généralement soumis à un processus de gestion, il serait intéressant d’inclure le déroulement des étapes/phases de ce processus aux fiches des projets pour y présenter, d’une manière ou d’une autre, ce qui a bien fonctionné ou non. L’application web pourrait proposer un tableau-calendrier sur les pages des fiches de projet dans l’optique de synthétiser visuellement ces processus. Pouvons-nous définir des aspects communs aux divers types de projets? Comment structurer un tel tableau? 
+
+La ville détient et utilise déjà des barèmes d’évaluation pour les différents types de soumissions. Pourrait-elle nous en fournir des extraits? 
+
+Les membres du comité notent que les projets rencontrés sont souvent mal contextualisés, tant au niveau de la conception (leur design) que de la documentation (les archives disponibles). Les architectes externes associés aux demandes déposées répondent rarement aux attentes en ce qui touche la prise en compte du contexte du site dans les propositions, l’intégration architecturale et historique. Une étude historique du site est souvent requise, mais celle-ci est malheureusement typiquement traitée de manière accessoire. Certains arrondissements regroupent présentement des banques de photos et de données pour documenter cette dimension des projets, mais ce n’est pas une pratique adoptée systématiquement. 
+
+Il serait surprenant d’arriver à obtenir les droits pour diffuser les études de site urbain commandées par les demandeurs et/ou les architectes, mais pourrions-nous avoir accès aux références et archives historiques colligées par celles-ci afin de les rendre publiques? Pour bien répondre aux lacunes soulevées, la plateforme nplex devra inclure autant que possible des photos historiques des lieux et des données ou images détaillant la morphologie des sites. 
+
+À noter que ce ne sont pas uniquement les architectes qui font ces études, elles sont aussi souvent mandatées à des consultants externes et des historiens car ce ne sont pas tous les architectes qui ont les compétences ou le réflexe de les produire. 
+
+Dans le même ordre d’idée, il serait aussi pertinent de profiter de nplex pour contextualiser les projets dans les orientations plus larges adoptées par les arrondissements ou la Ville. 
+
+Plusieurs participants observent une pauvre transmission des connaissances à l'interne. La communication est beaucoup axée sur l'oral avec parfois peu de documentation, un fonctionnement qui n’est pas nécessairement compatible avec un mouvement fréquent de personnel. 
+
+De manière générale, les membres du comité notent un manque d’échange de données et de connaissances entre les arrondissements. Tous gagneraient à se parler davantage, et dans le cadre des problématiques abordées par nplex, peut-être que le Bureau du Design pourrait être l'agent qui anime cette communication, la colle entre les différentes parties. 
+
+Le temps nécessaire pour faire les projets est généralement lié à sa qualité; un bon projet prend du temps. 
+
+## Notes 
+
+> Quoi retenir du déroulement de la séance (auto-critique, etc.) ?
