@@ -129,8 +129,8 @@ De manière générale, les membres du comité notent un manque d’échange de 
 
 Le temps nécessaire pour faire les projets est généralement lié à sa qualité; un bon projet prend du temps.
 
-Pour éviter que les documents de références (guides, fiches, etc.) ne se retrouvent tablettés rapidement, il faudrait permettre aux éditeurs (et potentiellement au public?) de les commenter, les réviser, etc.
+Pour éviter que les documents de références (guides, fiches, etc.) ne se retrouvent tablettés rapidement, certains participants mentionnent qu'il faudrait permettre aux éditeurs / utilisateurs de la plateforme (et potentiellement au public?) d'y ajouter des commentaires, des révisions, etc., qui permettront d'actualiser le contenu.
 
 ## Notes 
 
-> Note supplémentaires post-atelier. Quoi retenir du déroulement de la séance (auto-critique, etc.), points saillants ?
+> Notes supplémentaires post-atelier. Quoi retenir du déroulement de la séance (auto-critique, etc.), points saillants ?
