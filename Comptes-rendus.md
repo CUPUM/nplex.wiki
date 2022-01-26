@@ -15,6 +15,8 @@
 
 ## Description
 
+Lors de cet atelier, l’équipe de la CUPUM a pu présenter la vision globale du projet et sonder une première fois les cinq membres du comité de conseil. Cette séance permit de valider la justesse de la solution proposée et d’ajuster sommairement son cadrage en fonction des commentaires de fonctionnaires dont les pratiques sont directement visées par le projet, de préciser les tâches de développement et de conception, les besoins, et les contraintes à prendre en compte pour le reste du projet.
+
 ## Compte rendu 
 
 Certains arrondissements tiennent un processus annuel d’identification de projets exemplaires en termes de préservation du patrimoine, il serait intéressant pour l’équipe de conception et de développement de prendre connaissance de ce processus pour voir s’il est possible d’en tirer des éléments pertinents pour _nplex_. 
