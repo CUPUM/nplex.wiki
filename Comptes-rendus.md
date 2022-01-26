@@ -48,9 +48,11 @@ La ville et certaines initiatives indépendantes mobilisent déjà quelques plat
 
 ## Description
 
+Le comité de conseil a été invité à une séance d'idéation collaborative afin de poursuivre l'élaboration de la plateforme avec l'équipe de la chaire UNESCO et pour étayer la conception de l'architecture des données (CEN-R).
+
 ### Activités 
 
-L'atelier était organisé autour d’une suite d’exercices dirigés et d’une discussion qui avaient pour objectif d'aider à souligner des manquements particuliers à combler dans les contextes professionnels actuels des membres du comité de conseil ou des éléments supplémentaires à intégrer lors de la conception de l’application web. 
+Cet atelier était organisé autour d’une suite d’exercices dirigés et d’une discussion qui avaient pour objectif d'aider à souligner des manquements particuliers à combler dans les contextes professionnels actuels des membres du comité de conseil ou des éléments supplémentaires à intégrer lors de la conception de l’application web. 
 
 Dans un premier temps, les participants ont été invité à identifier, en quelques courts énoncés, les aspects structurants de leur définition de l’exemplarité en lien avec les projets typiquement croisés dans leur pratique quotidienne. Dans un deuxième temps, deux situations en lien avec la vocation visée de la plateforme _nplex_ ont été soumises aux participants:
 
