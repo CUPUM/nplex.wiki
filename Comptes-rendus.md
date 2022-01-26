@@ -13,6 +13,8 @@
 | Sébastien Aumais | Arrondissement de Ville-Marie | Participant |
 | Julien Rozon | Arrondissement de Ville-Marie | Participant |
 
+## Description
+
 ## Compte rendu 
 
 Certains arrondissements tiennent un processus annuel d’identification de projets exemplaires en termes de préservation du patrimoine, il serait intéressant pour l’équipe de conception et de développement de prendre connaissance de ce processus pour voir s’il est possible d’en tirer des éléments pertinents pour _nplex_. 
@@ -42,7 +44,9 @@ La ville et certaines initiatives indépendantes mobilisent déjà quelques plat
 | Sébastien Aumais | Arrondissement de Ville-Marie | Participant |
 | Julien Rozon | Arrondissement de Ville-Marie | Participant |
 
-## Activités 
+## Description
+
+### Activités 
 
 L'atelier était organisé autour d’une suite d’exercices dirigés et d’une discussion qui avaient pour objectif d'aider à souligner des manquements particuliers à combler dans les contextes professionnels actuels des membres du comité de conseil ou des éléments supplémentaires à intégrer lors de la conception de l’application web. 
 
