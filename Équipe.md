@@ -1,4 +1,4 @@
-# Direction, gestion, et développement
+# Chaire UNESCO
 
 - **Shin Koseki**<br>
 Titulaire de la CUPUM<br>
