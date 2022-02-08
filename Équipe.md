@@ -57,3 +57,6 @@ Gestionnaire immobilier
 - **Microclimat**
 
 - **Pelletier de Fontenay**
+
+- [**L'Abri**](www.labri.ca)<br>
+Johanne Richer: johanne@labri.ca
