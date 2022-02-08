@@ -6,7 +6,7 @@ Directeur
 
 - **Emmanuel Beaudry-Marchand**<br>
 Agent de recherche<br>
-Gestionnaire et développeur
+Gestionnaire et développeur principal
 
 # Services et expertises externes
 
