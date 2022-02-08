@@ -43,7 +43,7 @@ Ville de Montréal<br>
 Division des transactions<br>
 Gestionnaire immobilier
 
-- **Catherine Gingras**
+- **Catherine Gingras**<br>
 À inviter
 
 # Partenaires privés
