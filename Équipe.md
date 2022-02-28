@@ -1,4 +1,4 @@
-# Chaire UNESCO
+## Chaire UNESCO
 
 - **Shin Koseki**<br>
 Titulaire de la CUPUM<br>
@@ -8,15 +8,13 @@ Directeur
 Agent de recherche<br>
 Gestionnaire et développeur principal
 
-# Services et expertises externes
-
 ## Centre d'expertise numériquee en recherche (CEN-R) de l'Université de Montréal
 
 - **Soizic Ernoult**<br>
 
 - **Nima Behforouz**<br>
 
-# Comité de conseil
+## Comité de conseil
 
 - ~~**Jean-François Lusignan**<br>
 Ville de Montréal<br>
@@ -46,17 +44,22 @@ Gestionnaire immobilier
 - **Catherine Gingras**<br>
 À inviter
 
-# Partenaires privés
+## Partenaires privés
 
-- **Atelier SUWA**
+- [**Atelier SUWA**](https://www.s-uwa.ca/)<br>
+Marie-Ève Lamarre Brodsky
 
-- **La Shed**
+- [**La Shed**](https://www.lashedarchitecture.com/)<br>
+Christian Laporte
 
-- **L. McComber**
+- [**L. McComber**](https://lmccomber.ca/en/)<br>
+Pascale Barette-Brisson
 
-- **Microclimat**
+- [**Microclimat**](http://www.microclimat.ca/fr/)<br>
+Olivier Lajeunesse-Travers
 
-- **Pelletier de Fontenay**
+- [**Pelletier de Fontenay**](http://www.pelletierdefontenay.com/)<br>
+Hubert Pelletier
 
 - [**L'Abri**](www.labri.ca)<br>
-Johanne Richer: johanne@labri.ca
+Johanne Richer
