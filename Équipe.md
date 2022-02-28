@@ -8,7 +8,7 @@ Directeur
 Agent de recherche<br>
 Gestionnaire et développeur principal
 
-## Centre d'expertise numériquee en recherche (CEN-R) de l'Université de Montréal
+## Centre d'expertise numérique en recherche (CEN-R)
 
 - **Soizic Ernoult**<br>
 
