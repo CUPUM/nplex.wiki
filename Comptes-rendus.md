@@ -70,7 +70,7 @@ Enfin, l’activité s’est conclue avec une discussion ouverte autour des scé
 
 ## Compte rendu 
 
-### Aspects d'exemplarité
+### Retour sur l'exercice des aspects d'exemplarité
 
 Les résultats de ce premier exercice visant à contribuer au cadrage de l’exemplarité sont disponible sous la forme d'un tableau blanc virtuel ici: https://www.figma.com/file/obTuJ89sYcqhxGvzg9bcpc/atelier-1-ideation?node-id=0%3A1
 
@@ -109,13 +109,13 @@ Voici, sous forme de liste, l'essentiel des énoncés partagés par les particip
 - Met en valeur un savoir-faire local
 - L'exemplarité dans la pratique et la démarche, pas seulement dans le résultat
 
-### Scénarios
+### Retour sur les scénarios
 
-Pour le travail de certains, il y a un intérêt dans l’éventuel accès à un cadre de référence maintenu à jour périodiquement. Tous les participants d'un projet n'ont pas la même voix, un cadre pourrait contribuer à «&nbsp;égaliser&nbsp;» la place de tous. Ce cadre de référence pourrait prendre la forme d'une base de données accessible qui documente des précédents, des meilleures pratiques, des projets qui se sont distingués. Il a aussi été soulignée qu'il serait pertinent d'inclure dans ces références des post-mortem des projets ayant moins bien fonctionnés, leurs étapes ou processus problématiques.
+Pour le travail de certains, il y a un intérêt dans l’éventuel accès à un cadre de référence maintenu à jour périodiquement. Tous les participants d'un projet n'ont pas la même voix, un cadre pourrait contribuer à «&nbsp;égaliser&nbsp;» la place de tous. Ce cadre de référence pourrait prendre la forme d'une base de données accessible qui documente des précédents, des meilleures pratiques, des projets qui se sont distingués. Il a aussi été soulignée qu'il serait pertinent d'inclure dans ces références des _post-mortem_ des projets ayant moins bien fonctionnés, de leurs étapes ou processus problématiques.
 
-Un participant note aussi qu'il est particulier que les nouveaux projets de construction à Montréal ne propose jamais de bâtiments de type «&nbsp;plex&nbsp;». Peut-être que la plateforme pourrait mettre en valeur cette forme urbaine, ou proposer du contenu qui se questionne sur leur absence dans les nouveaux projets?
+Un participant note aussi qu'il est particulier que les nouveaux projets de construction à Montréal ne proposent jamais de bâtiments de type «&nbsp;plex&nbsp;». Peut-être que la plateforme pourrait mettre en valeur cette forme urbaine, ou proposer du contenu qui se questionne quant à leur absence parmi les nouveaux projets?
 
-La direction de l’urbanisme met en place un processus de gestion pour chaque projet. Ce processus s’étend de la planification jusqu’à la mise en œuvre et comprend des jalons spécifiques tels que des présentations, des consultations citoyennes. Malgré qu’il s’agisse là d’une échelle de gestion beaucoup plus large que les projets visés par nplex, les préoccupations de cette gestion marquent tout de même de manière important le contexte des petits projets de développement.
+Le service de l’urbanisme met en place un processus de gestion pour chaque projet. Ce processus s’étend de la planification jusqu’à la mise en œuvre et comprend des jalons spécifiques tels que des présentations et des consultations citoyennes. Malgré qu’il s’agisse là d’une échelle de gestion beaucoup plus large que celle des projets visés par nplex, les préoccupations qui en émergent marquent tout de même de manière important le contexte des petits projets de développement.
 
 Il serait intéressant d’inclure le déroulement des étapes/phases de processus similaires, à une plus petite échelle, dans les fiches des projets pour y présenter une synthèse chronologique de ce qui a bien fonctionné ou non. L’application web pourrait proposer un tableau-calendrier sur les pages des fiches de projet dans l’optique de synthétiser visuellement ces processus. Pouvons-nous définir des aspects communs aux divers types de projets? Comment structurer un tel tableau?
 
