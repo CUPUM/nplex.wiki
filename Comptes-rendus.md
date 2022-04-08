@@ -150,7 +150,7 @@ Pour éviter que les documents de références (guides, fiches, etc.) ne se retr
 | Nom | Affiliation | Rôle |
 |--- | --- | --- |
 | Emmanuel Beaudry Marchand | CUPUM | Animateur |
-| Shin Koseki | CUPUM | Animateur |
+| Shin Koseki | CUPUM | Participant / spectateur |
 | Jeanne Leblanc-Trudeau | VdeM | Participante |
 | Elise Lacoursière Bourget | Arrondissement d’Outremont | Participante |
 | Sébastien Aumais | Arrondissement de Ville-Marie | Participant |
