@@ -158,7 +158,7 @@ Pour éviter que les documents de références (guides, fiches, etc.) ne se retr
 
 ## Description
 
-## Ordre du jour
+### Ordre du jour
 
 * Présentation de l’orientation du projet
   * Structure générale du site
