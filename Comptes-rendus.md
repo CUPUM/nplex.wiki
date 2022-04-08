@@ -158,9 +158,23 @@ Pour éviter que les documents de références (guides, fiches, etc.) ne se retr
 
 ## Description
 
+* Présentation de l’orientation du projet
+  * Structure générale du site
+  * Maquettes graphiques
+* « Modèle » de données
+  * Survol des enjeux et références
+  * Les fiches de projet
+    * Exercice 1 : Identification de données manquantes
+  * Contraintes rencontrées
+    * Enjeux de sécurité et de confidentialité au niveau de certaines données
+    * Discussion quant aux moyens de les surmonter.
+    * Exercice 2 : Identification d'enjeux supplémentaires d'accès à l'information
+* Présentation du dépôt GitHub du projet.
+
 ## Notes / retours
 
 - Plusieurs données liées à la localisation des lieux (zone, PIIA, secteurs d'intérêt particulier, etc.) sont en constante évolution. Il faudrait réfléchir à comment refléter les ressources _à jour_ de la ville sur nplex. Peut-être en redirigeant (liens externe) vers les pages appropriées plutôt qu'en affichant l'information de manière statique dans les fiches de projet?
+  - Pour lien vers ressource de la ville, favoriser un lien vers une page avec boîte de recherche plutôt que vers un document spécifique.
 - Définir plus clairement le processus de création et d'édition des fiches. Qui peut modifier une fiche déjà créer? Comment obtenir droits d'édition sur un fiche créée par une autre personne?
 - Comment gérer une recherche d'une adresse absente dans la base de données?
   - Si l'adresse se retrouve dans un cercle de localisation d'un projet existant, proposer le projet
