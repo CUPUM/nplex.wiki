@@ -142,3 +142,31 @@ Pour éviter que les documents de références (guides, fiches, etc.) ne se retr
 ## Notes 
 
 > Notes supplémentaires post-atelier. Quoi retenir du déroulement de la séance (auto-critique, etc.), points saillants ?
+
+# Atelier 2: Structure générale, maquettes graphiques, et modèle de données 
+
+## Personnes présentes
+
+| Nom | Affiliation | Rôle |
+|--- | --- | --- |
+| Emmanuel Beaudry Marchand | CUPUM | Animateur |
+| Shin Koseki | CUPUM | Animateur |
+| Jeanne Leblanc-Trudeau | VdeM | Participante |
+| Elise Lacoursière Bourget | Arrondissement d’Outremont | Participante |
+| Sébastien Aumais | Arrondissement de Ville-Marie | Participant |
+| Catherine Gingras | Arrondissement du Plateau-Mont-Royal | Participante |
+
+## Description
+
+## Notes / retours
+
+- Plusieurs données liées à la localisation des lieux (zone, PIIA, secteurs d'intérêt particulier, etc.) sont en constante évolution. Il faudrait réfléchir à comment refléter les ressources _à jour_ de la ville sur nplex. Peut-être en redirigeant (liens externe) vers les pages appropriées plutôt qu'en affichant l'information de manière statique dans les fiches de projet?
+- Définir plus clairement le processus de création et d'édition des fiches. Qui peut modifier une fiche déjà créer? Comment obtenir droits d'édition sur un fiche créée par une autre personne?
+- Comment gérer une recherche d'une adresse absente dans la base de données?
+  - Si l'adresse se retrouve dans un cercle de localisation d'un projet existant, proposer le projet
+  - Si l'adresse n'existe pas et ne touche aucune localisation existante, proposer montrer les projets à proximité, proposer de créer une fiche, et donner un lien vers la carte interactive de montréal (Spectrum) pour y trouver tout les informations spécifiques à ladite adresse.
+  - Documenter le recours à des subventions au niveau des `coûts` du projet.
+  - Pour donner un caractère participatif à l'évaluation de l'exemplarité des projets, réfléchir à un système de notation (ex.: 0-5 étoiles) ouvert à tous les utilisateurs authentifiés.
+  - Consulter le PIIA du Plateau-Mont-Royal pour étudier les indicateurs qui y sont présentés
+  - Pour aider à définir la liste des types d'ouvrages et comment concevoir les différents types d'acteurs, consulter: https://www.monguidedupatrimoine.com/
+
