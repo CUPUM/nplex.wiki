@@ -175,13 +175,13 @@ Pour éviter que les documents de références (guides, fiches, etc.) ne se retr
 
 ## Notes / retours
 
-- Plusieurs données liées à la localisation des lieux (zone, PIIA, secteurs d'intérêt particulier, etc.) sont en constante évolution. Il faudrait réfléchir à comment refléter les ressources _à jour_ de la ville sur nplex. Peut-être en redirigeant (liens externe) vers les pages appropriées plutôt qu'en affichant l'information de manière statique dans les fiches de projet?
-  - Pour lien vers ressource de la ville, favoriser un lien vers une page avec boîte de recherche plutôt que vers un document spécifique.
+- Plusieurs données liées à la localisation des lieux (zone, PIIA, secteurs d'intérêt particulier, etc.) sont en constante évolution. Il faudrait réfléchir à comment refléter les ressources _à jour_ de la ville sur nplex. Peut-être en redirigeant vers les pages appropriées à l'aide de liens externes plutôt qu'en affichant l'information de manière statique dans les fiches de projet?
+  - Pour un lien vers les ressources de la ville, favoriser un lien vers une page avec boîte de recherche plutôt que vers un document spécifique. Les documents deviennent souvent désuets ou innaccessibles.
 - Définir plus clairement le processus de création et d'édition des fiches. Qui peut modifier une fiche déjà créer? Comment obtenir droits d'édition sur un fiche créée par une autre personne?
-- Comment gérer une recherche d'une adresse absente dans la base de données?
+- Comment gérer la recherche d'une adresse absente dans la base de données?
   - Si l'adresse se retrouve dans un cercle de localisation d'un projet existant, proposer le projet
   - Si l'adresse n'existe pas et ne touche aucune localisation existante, proposer montrer les projets à proximité, proposer de créer une fiche, et donner un lien vers la carte interactive de montréal (Spectrum) pour y trouver tout les informations spécifiques à ladite adresse.
-  - Documenter le recours à des subventions au niveau des `coûts` du projet.
+  - Documenter le recours à des subventions au niveau des coûts du projet.
   - Pour donner un caractère participatif à l'évaluation de l'exemplarité des projets, réfléchir à un système de notation (ex.: 0-5 étoiles) ouvert à tous les utilisateurs authentifiés.
   - Consulter le PIIA du Plateau-Mont-Royal pour étudier les indicateurs qui y sont présentés
   - Pour aider à définir la liste des types d'ouvrages et comment concevoir les différents types d'acteurs, consulter: https://www.monguidedupatrimoine.com/
