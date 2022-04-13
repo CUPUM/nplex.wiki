@@ -183,7 +183,7 @@ Pour éviter que les documents de références (guides, fiches, etc.) ne se retr
   - Si l'adresse n'existe pas et ne touche aucune localisation existante, proposer montrer les projets à proximité, proposer de créer une fiche, et donner un lien vers la carte interactive de montréal (Spectrum) pour y trouver tout les informations spécifiques à ladite adresse.
   - Documenter le recours à des subventions au niveau des coûts du projet.
   - Pour donner un caractère participatif à l'évaluation de l'exemplarité des projets, réfléchir à un système de notation (ex.: 0-5 étoiles) ouvert à tous les utilisateurs authentifiés.
-  - Consulter le PIIA du Plateau-Mont-Royal pour étudier les indicateurs qui y sont présentés
+  - Consulter le PIIA du Plateau-Mont-Royal pour étudier les indicateurs qui y sont présentés: https://montreal.ca/articles/plans-dimplantation-et-dintegration-architecturale-piia-le-plateau-20516
   - Pour aider à définir la liste des types d'ouvrages et comment concevoir les différents types d'acteurs, consulter: https://www.monguidedupatrimoine.com/
 - Réfléchir au contraste graphique de l'interface pour assurer lisibilité sur écrans de moins bonne qualité
 
