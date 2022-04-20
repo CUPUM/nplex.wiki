@@ -16,11 +16,11 @@ Gestionnaire et développeur principal
 
 ## Comité de conseil
 
-- ~~**Jean-François Lusignan**<br>
+- **Jean-François Lusignan**<br>
 Ville de Montréal<br>
 Division des projets urbains, Direction de l'urbanisme, Service de l'urbanisme et de la mobilité<br>
-Conseiller en aménagement~~<br>
-(S'est retiré du projet par manque de temps)
+Conseiller en aménagement<br>
+_Participation à l'atelier 0 seulement_
 
 - **Jeanne Leblanc-Trudeau**<br>
 Ville de Montréal<br>
@@ -40,9 +40,16 @@ Architecte
 Ville de Montréal<br>
 Division des transactions<br>
 Gestionnaire immobilier
+_Participation aux ateliers 0 et 1_
 
 - **Catherine Gingras**<br>
-À inviter
+Arrondissement du Plateau-Mont-Royal
+Direction du développement du territoire et des études techniques
+Conseillère en aménagement
+_Participation à l'atelier 2_
+
+- **Mathias Losco**<br>
+_En processus d'accueil au comité_
 
 ## Partenaires privés
 
