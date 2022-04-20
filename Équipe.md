@@ -39,13 +39,13 @@ Architecte
 - **Julien Rozon**<br>
 Ville de Montréal<br>
 Division des transactions<br>
-Gestionnaire immobilier
+Gestionnaire immobilier<br>
 _Participation aux ateliers 0 et 1_
 
 - **Catherine Gingras**<br>
 Arrondissement du Plateau-Mont-Royal
 Direction du développement du territoire et des études techniques
-Conseillère en aménagement
+Conseillère en aménagement<br>
 _Participation à l'atelier 2_
 
 - **Mathias Losco**<br>
