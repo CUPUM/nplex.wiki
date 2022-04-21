@@ -131,7 +131,7 @@ Il serait surprenant d’arriver à obtenir les droits pour diffuser les études
 
 Dans le même ordre d’idée, il serait aussi pertinent de profiter de _nplex_ pour contextualiser les projets dans les orientations plus larges adoptées par les arrondissements ou la Ville.
 
-Plusieurs participants observent une pauvre transmission des connaissances à l'interne. La communication est beaucoup axée sur l'oral avec parfois peu de documentation, un fonctionnement qui n’est pas nécessairement compatible avec un mouvement fréquent de personnel.
+Plusieurs participants observent une pauvre transmission des connaissances à l'interne. La communication est beaucoup axée sur l'oral avec parfois peu de documentation, un fonctionnement qui n’est pas nécessairement compatible avec une rotation fréquente de personnel.
 
 De manière générale, les membres du comité notent un manque d’échange de données et de connaissances entre les arrondissements. Tous gagneraient à se parler davantage, et dans le cadre des problématiques abordées par _nplex_, peut-être que le Bureau du Design pourrait être l'agent qui anime cette communication, la colle entre les différentes parties. Certains remarquent aussi une division entre les arrondissements et la ville centre où des connaissances et outils sollicités par les uns ne sont pas toujours accessibles aux autres.
 
@@ -175,7 +175,7 @@ Pour éviter que les documents de références (guides, fiches, etc.) ne se retr
 
 ## Notes / retours
 
-- Plusieurs données liées à la localisation des lieux (zone, PIIA, secteurs d'intérêt particulier, etc.) sont en constante évolution. Il faudrait réfléchir à comment refléter les ressources _à jour_ de la ville sur nplex. Peut-être en redirigeant vers les pages appropriées à l'aide de liens externes plutôt qu'en affichant l'information de manière statique dans les fiches de projet?
+- Plusieurs données liées à la localisation des lieux (zone, PIIA, secteurs d'intérêt particulier, etc.) sont «mouvantes», en évolution. Il faudrait réfléchir à comment refléter les ressources _à jour_ de la ville sur nplex. Une avenue envisageable serait de rediriger les utilisateurs vers les pages appropriées à l'aide de liens externes plutôt que d'afficher l'information de manière statique dans les fiches de projet.
   - Pour un lien vers les ressources de la ville, favoriser un lien vers une page avec boîte de recherche plutôt que vers un document spécifique. Les documents deviennent souvent désuets ou innaccessibles.
 - Définir plus clairement le processus de création et d'édition des fiches. Qui peut modifier une fiche déjà créer? Comment obtenir droits d'édition sur un fiche créée par une autre personne?
 - Comment gérer la recherche d'une adresse absente dans la base de données?
