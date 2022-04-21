@@ -7,8 +7,8 @@
 | Shin Koseki | CUPUM | Animateur |
 | Emmanuel Beaudry Marchand | CUPUM | Animateur |
 | Nima Behforouz | CEN-R | Observateur |
-| Jean-François Lusignan | VdeM | Participant |
-| Jeanne Leblanc-Trudeau | VdeM | Participante |
+| Jean-François Lusignan | Ville de Montréal | Participant |
+| Jeanne Leblanc-Trudeau | Ville de Montréal | Participante |
 | Elise Lacoursière Bourget | Arrondissement d’Outremont | Participante |
 | Sébastien Aumais | Arrondissement de Ville-Marie | Participant |
 | Julien Rozon | Arrondissement de Ville-Marie | Participant |
@@ -41,7 +41,7 @@ La ville et certaines initiatives indépendantes mobilisent déjà quelques plat
 | Soizic Ernoult | CEN-R | Observatrice |
 | Nima Behforouz | CEN-R | Observateur |
 | Shin Koseki | CUPUM | Participant |
-| Jeanne Leblanc-Trudeau | VdeM | Participante |
+| Jeanne Leblanc-Trudeau | Ville de Montréal | Participante |
 | Elise Lacoursière Bourget | Arrondissement d’Outremont | Participante |
 | Sébastien Aumais | Arrondissement de Ville-Marie | Participant |
 | Julien Rozon | Arrondissement de Ville-Marie | Participant |
@@ -151,7 +151,7 @@ Pour éviter que les documents de références (guides, fiches, etc.) ne se retr
 |--- | --- | --- |
 | Emmanuel Beaudry Marchand | CUPUM | Animateur |
 | Shin Koseki | CUPUM | Participant / Co-animateur |
-| Jeanne Leblanc-Trudeau | VdeM | Participante |
+| Jeanne Leblanc-Trudeau | Ville de Montréal | Participante |
 | Elise Lacoursière Bourget | Arrondissement d’Outremont | Participante |
 | Sébastien Aumais | Arrondissement de Ville-Marie | Participant |
 | Catherine Gingras | Arrondissement du Plateau-Mont-Royal | Participante |
