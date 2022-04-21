@@ -54,10 +54,10 @@ Division des transactions<br>
 Gestionnaire immobilier<br>
 _Participation aux ateliers 0 et 1_
 
-## Partenaires privés
+## Collaborateurs privés
 
 - [**Atelier SUWA**](https://www.s-uwa.ca/)<br>
-Marie-Ève Lamarre Brodsky
+Marie-Eve Lamarre Brodsky
 
 - [**La Shed**](https://www.lashedarchitecture.com/)<br>
 Christian Laporte
