@@ -1,5 +1,7 @@
 ## Utilisateurs et profils
 
+Un utilisateur qui se crée un compte sur Nplex recevra automatiquement un nouveau profil ainsi qu'un rôle qui déterminera ses permissions et accès aux données à travers la plateforme.
+
 ## Projets
 
 ## Organisations
@@ -16,7 +18,7 @@ Il est possible d'explorer Nplex en tant qu'utilisateur non-authentifié (sans c
 
 - `nplex`
   
-  Ce rôle doit être attribué à __un seul__ `users_profiles.user_id` et dénote un compte administrateur au statut particulier et à usages variés:
+  Ce rôle doit être attribué à __un seul__ profil (via le panneau de contrôle de la base de donnée) et dénote un compte administrateur au statut particulier et à usages variés:
   - Le profil avec ce rôle se fait relégué automatiquement les droits d'auteur pour les fiches dont l'auteur d'origine décide de supprimer sont compte
   - Les publications « officielles » de la plateforme (les guides, les nouvelles, etc.) devraient être attribuées à ce profil. Pour ce faire, les utilisateurs `admin` auront l'option d'attribuer au dit profil les publications qu'ils créent. (Cependant les modifications subséquentes des données devraient être rattachées au utilisateurs qui en sont à l'origine)
 
@@ -46,10 +48,8 @@ Comme nous voulons permettre aux utilisateurs-visiteurs de proposer l'ajout de n
 
 - `rejected_approval`
 
-  asd
+  Une publication rejetée signifie une publication ayant fait objet d'une demande de publication (par un utilisateur visiteur) et ayant été refusée par un `admin` lors de sont processus d'approbation. Ces fiches demeurent accessibles aux auteurs et utilisateurs qui en sont collaborateurs et peuvent être resoumise pour publication après modification.
 
 - `published`
 
-
-### 
-
+  Toute fiche portant ce statut sera accessible publiquement sur le site, tant aux utilisateurs authentifiés qu'aux utilisateurs sans compte.
