@@ -18,9 +18,9 @@ Il est possible d'explorer Nplex en tant qu'utilisateur non-authentifié (sans c
 
 - `nplex`
   
-  Ce rôle doit être attribué à __un seul__ profil (via le panneau de contrôle de la base de donnée) et dénote un compte administrateur au statut particulier et à usages variés:
-  - Le profil avec ce rôle se fait relégué automatiquement les droits d'auteur pour les fiches dont l'auteur d'origine décide de supprimer sont compte
-  - Les publications « officielles » de la plateforme (les guides, les nouvelles, etc.) devraient être attribuées à ce profil. Pour ce faire, les utilisateurs `admin` auront l'option d'attribuer au dit profil les publications qu'ils créent. (Cependant les modifications subséquentes des données devraient être rattachées au utilisateurs qui en sont à l'origine)
+  Ce rôle doit en tout temps être attribué à __un seul et unique__ profil (cette attribution se fait automatiquement lors du premier enregistrement de compte). Il dénote un compte administrateur au statut particulier et à usages variés:
+  - Le profil avec ce rôle se fait relégué automatiquement les droits d'auteur pour les fiches dont l'auteur d'origine décide de supprimer sont compte. Cela évite ainsi de perdre le travail fait. Si un utilisateur désire supprimer ses fiches, il doit le faire avant de supprimer son compte.
+  - Les publications « officielles » de la plateforme (les guides, les nouvelles, etc.) devraient être attribuées à ce profil. Pour ce faire, les utilisateurs `admin` auront l'option d'attribuer au dit profil les publications qu'ils créent. Cependant les modifications subséquentes des données devraient être rattachées au utilisateurs qui en sont à l'origine.
 
 - `admin`
 
