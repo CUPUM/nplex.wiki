@@ -4,6 +4,20 @@ Un utilisateur qui se crée un compte sur Nplex recevra automatiquement un nouve
 
 ## Projets
 
+Les fiches-projet de Nplex sont composées d'un ensemble de métadonnées complémentaires, certaines de nature plus "libre" (ex.: `description`, `location_geometry`, etc.), d'autre de nature stricte, basées sur des listes contrôlées de descripteurs pré-définies par les administrateurs et éditeurs de contenu.
+
+### Les descripteurs de projet
+
+Les descripteurs de projets (ou `projects_descriptors`) sont une collection de listes contrôlées et statiques établies au sein de la base de données afin de permettre une description normalisée de certaines caractéristiques de base des projets. Ces listes sont les suivantes:
+
+#### Catégorie de projet (`project_category`)
+
+#### Type de projet (`project_type`)
+
+##### Association des types de projets aux grandes catégories
+
+#### Propriété du site de projet (`project_site_ownership`)
+
 ## Organisations
 
 ## Acteurs
