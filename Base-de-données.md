@@ -4,7 +4,12 @@ Un utilisateur qui se crée un compte sur Nplex recevra automatiquement un nouve
 
 ## Projets
 
-Les fiches-projet de Nplex sont composées d'un ensemble de métadonnées complémentaires, certaines de nature plus "libre" (ex.: `description`, `location_geometry`, etc.), d'autre de nature stricte, basées sur des listes contrôlées de descripteurs pré-définies par les administrateurs et éditeurs de contenu.
+Les fiches-projet de Nplex sont composées de diverses métadonnées recueillies et gérées selon deux modes:
+
+1. Des données entrées directement sur Nplex par les éditeurs de fiches; 
+2. Des informations complémentaires inférées en croisant ces premières données avec des jeux de données de sources externes (Ville de Montréal, Gouvernement du Québec, etc.).
+
+Du premier groupe de données, certaines sont de nature plutôt "libre" (ex.: `description`, `location_geometry`, etc.) alors que d'autres sont cadrées plus strictement, basées sur des listes contrôlées de descripteurs pré-définis par les administrateurs et éditeurs de contenu.
 
 ### Les descripteurs de projet
 
