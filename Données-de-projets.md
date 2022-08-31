@@ -1,9 +1,3 @@
-## Utilisateurs et profils
-
-Un utilisateur qui se crée un compte sur Nplex recevra automatiquement un nouveau profil ainsi qu'un rôle qui déterminera ses permissions et accès aux données à travers la plateforme. Le rôle attribué par défaut est celui du moindre privilège: `visitor` (voir plus bas).
-
-## Projets
-
 Les fiches-projet de Nplex sont composées de diverses métadonnées recueillies et gérées selon deux modes:
 
 1. Des données entrées directement sur Nplex par les éditeurs de fiches; 
