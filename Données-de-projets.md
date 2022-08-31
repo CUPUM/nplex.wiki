@@ -11,21 +11,45 @@ flowchart TB
   src2[(Données API externes)]
 ```
 
-### Les descripteurs de projet
+## Listes de descripteurs
 
-Les descripteurs de projets (ou `projects_descriptors`) sont une collection de listes contrôlées et statiques établies au sein de la base de données afin de permettre une description normalisée de certaines caractéristiques de base des projets. Ces listes sont les suivantes:
+Les listes de descripteurs de projets sont une collection de listes, contrôlées ou statiques, établies au sein de la base de données et qui servent à normaliser la description de certaines caractéristiques de base des projets. Ces listes sont les suivantes:
 
-#### Catégorie de projet (`project_category`)
+### Catégories de projet (`project_category`)
 
-#### Type de projet (`project_type`)
+### Types de projet (`project_type`)
 
-##### Association des types de projets aux grandes catégories
+#### Association des types de projets aux grandes catégories
 
-#### Propriété du site de projet (`project_site_ownership`)
+### Propriété du site (`project_site_ownership`)
 
-## Organisations
+### Catégories d'usage du site
 
-## Acteurs
+### Usages (principaux et secondaires) du site
+
+#### Association des usages aux catégories d'usages
+
+### Modes d'implantation
+
+### Origines de matériau
+
+### Types de matériau
+
+### Usages de matériau
+
+### Types d'événement
+
+#### Association de types d'événements avec types d'événements enfants (pour imbrication de sous-événements)
+
+### Catégories d'indicateurs d'exemplarité
+
+### Indicateurs d'exemplarité
+
+## Données libres
+
+Outre les données contraintes à des listes, les fiches de projets comportent aussi un éventail de données supplémentaires:
+
+[to do]
 
 ## Statut de publication
 
