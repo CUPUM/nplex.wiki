@@ -1,5 +1,13 @@
 La plateforme Nplex comporte deux volets de navigation: un volet d'exploration ouvert à tout le monde, et un volet de gestion de contenu, accessible à un sous--ensemble d'utilisateurs adéquatement authentifiés. Un utilisateur qui se crée un compte sur Nplex recevra automatiquement un nouveau profil ainsi qu'un rôle qui déterminera ses permissions et accès aux données à travers la plateforme. Le rôle attribué par défaut est celui du moindre privilège: `visitor` (voir plus bas).
 
+## Métadonnées
+
+Dans la base de données, un utilisateur est défini à travers un ensemble de tables qui divisent les données de manière à assurer une granularité dans la gestion des permissions (_RLS policies_):
+
+- La table `auth.users` par défaut de Supabase.
+- Une table `public.users_profiles` (1:1 avec `auth.users`) qui comprend les information publique du profile utilisateur
+- Une table `public.users_roles`(1:1 avec `public.users_profiles`) qui détermine le rôle de chaque utilisateur, avec des droits de modification limités aux utilisateurs `admin`.
+
 ## Rôle d'utilisateur (_type énuméré_)
 
 Outre les listes contrôlées, la base de données de Nplex met en place un ensemble de types énumérés (`enum`) servant à typer des métadonnées selon des critères qui ne sont pas prévus d'évoluer (ou qui évolueront très rarement). L'encadrement des rôles d'utilisateur s'appuie directement sur un tel type de données.
