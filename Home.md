@@ -1,1 +1,1 @@
-Welcome to the nplex wiki!
+Bienvenue sur le wiki du projet Nplex!
