@@ -24,7 +24,7 @@ Afin de contribuer à la réduction de l'empreinte écologique et à l'optimisat
 
 Ensuite, un projet durable doit être flexible, c'est-à-dire qu'il doit être facilement adaptable à plusieurs fonctions, plusieurs publics et plusieurs conditions climatiques (DAVOS 8 critères, p. 25). Le projet doit donc prendre en compte le contexte actuel dans lequel il s'insère, mais également les divers contextes futurs possibles. La flexibilité du projet peut se déployer au quotidien, au travers des saisons ou sur plusieurs années. Pour se faire, le projet intègre une vision à long terme afin de prolonger la vie utile de ce dernier (Agena MTL, p. 21).
 
-[exemple](#_Exemple_de_durabilit%C3%A9)
+[exemple]
 
 ## Résilience
 
@@ -42,7 +42,7 @@ Afin de tirer le plus de bénéfices de la végétation et de conserver la biodi
 
 Le projet doit également permettre une certaine résilience sociale, en facilitant l'accès aux services en période de crise, notamment (Agenda Mtl, p. 46). Pour ce faire, le projet limite la pression qu'il exerce sur les réseaux (internet, égouts, routes, etc.) et s'efforce de les rendre moins vulnérables grâce à un entretien régulier. Le projet permet également aux personnes de se rassembler, de s'informer et de se mobiliser afin d'être résilientes aux changements sociaux, culturels et naturels, en portant une attention particulière aux communautés et aux personnes vulnérables.
 
-[exemples](#_Exemples_de_durabilit%C3%A9)
+[exemples]
 
 ## Modération de la consommation énergétique
 
@@ -58,7 +58,7 @@ Cela peut notamment être réalisé en optimisant l'impact de la lumière nature
 
 La chaleur produite par le soleil, et la configuration de réseaux de redistribution de la chaleur, peuvent également aider à modérer naturellement la température. Idéalement, 60% de la surface totale des fenêtres devrait se situer sur la façade sud, pour le bien-être et l'optimisation thermique en hiver (https://www.ecohabitation.com/guides/2659/quelle-est-la-proportion-de-surface-vitree-necessaire-dans-une-maison/). Des méthodes d'occultation des fenêtres, comme des stores, des pellicules réfléchissantes ou des feuillus plantés devant le bâtiment, sont à prévoir pour éviter les gains thermiques trop importants en été. L'aménagement du projet promeut la mobilité durable.
 
-[exemple](#_Exemple_de_mod%C3%A9ration)
+[exemple]
 
 ## Optimisation économique
 
@@ -68,7 +68,7 @@ L'optimisation économique d'un projet passe par plusieurs aspects. Même si le 
 
 La croissance engendrée par l'investissement doit tenir en compte des enjeux comme la gentrification et la croissance du cout de la vie, afin de favoriser une viabilité économique à long terme du projet (DAVOS 8 critères, p. 35). Il faut également viser à remplir les besoins actuels et projetés et promouvoir une culture de la suffisance (DAVOS 8 critères, p. 36). Finalement, l'utilisation de programmes de subvention est un acteur d'optimisation économique à considérer dans l'évaluation des projets.
 
-[exemple](#_Exemple_d%E2%80%99optimisation_%C3%A9conomique)
+[exemple]
 
 ## Attractivité et valorisation culturelle
 
@@ -82,7 +82,7 @@ L'instigateur du projet ne se contente pas d'imiter ce qui se fait dans les alen
 
 Un projet attractif est un projet qui met en valeur l'histoire du lieu, en permettant une reconnaissance et une conservation des traces de son passé, afin de faire perdurer la valeur identitaire liée au lieu (DAVOS 8 critères, p. 44).
 
-[exemple](#_Exemples_d%E2%80%99attractivit%C3%A9_et)
+[exemple]
 
 ## Innovation
 
@@ -94,7 +94,7 @@ Un design novateur est un élément important de l'exemplarité d'un projet. On 
 
 De nouvelles technologies peuvent être intégrées de manière significative dans le projet. Des technologies plus communes peuvent également être intégrées de manière novatrice dans le projet. Finalement, l'implication de la relève dans le projet permet de stimuler l'innovation. Une partie des concepteurs, de la main-d'œuvre et des initiateurs du projet sont alors de jeunes professionnels. Dans le cas des projets familiaux ou communautaires, les enfants et adolescents sont impliqués dans le processus et y apportent leurs idées.
 
-[exemples](#_Exemples_d%E2%80%98innovation)
+[exemples]
 
 ## Équité et inclusivité
 
@@ -106,7 +106,7 @@ Un projet inclusif favorise les usages mixtes et l'inclusion des personnes d'âg
 
 Le projet doit donc prendre en compte la diversité de genre, de culture, de religion, d'intérêts et de capacités des usagers susceptibles de fréquenter le lieu afin de le rendre accessible et stimulant. Des mesures d'adaptation et d'inclusion sont mises en place afin de favoriser le traitement équitable de tous. L'équité et l'inclusivité permettent également de favoriser la cohésion sociale (Agenda Mtl, p. 38).
 
-[exemple](#_Exemple_d%E2%80%99%C3%A9quit%C3%A9_et)
+[exemple]
 
 ## Bien-être
 
@@ -120,7 +120,7 @@ Un projet valorisant le bien-être évite l'utilisation de matériaux toxiques o
 
 Finalement, un lieu qui favorise de saines habitudes de vie, comme l'exercice physique, la relaxation ou la saine alimentation, y favorise le bien-être (Agenda Mtl, p. 36).
 
-[exemple](#_Exemple_de_bien-%C3%AAtre)
+[exemple]
 
 ## Conclusion
 
